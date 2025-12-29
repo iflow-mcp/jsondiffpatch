@@ -1,11 +1,15 @@
 {
-	"name": "diff-mcp",
+	"name": "@iflow-mcp/benjamine_diff-mcp",
 	"version": "0.0.4",
 	"author": "Benjamin Eidelman <beneidel@gmail.com>",
 	"description": "MCP server to compare text or data and get a readable diff (supports text, json, jsonc, yaml, toml, etc.)",
-	"contributors": ["Benjamin Eidelman <beneidel@gmail.com>"],
+	"contributors": [
+		"Benjamin Eidelman <beneidel@gmail.com>"
+	],
 	"type": "module",
-	"files": ["build"],
+	"files": [
+		"build"
+	],
 	"bin": {
 		"diff-mcp": "./build/index.js"
 	},
@@ -22,10 +26,17 @@
 		"type": "git",
 		"url": "https://github.com/benjamine/jsondiffpatch.git"
 	},
-	"keywords": ["mcp", "compare", "diff", "json", "jsondiffpatch"],
+	"keywords": [
+		"mcp",
+		"compare",
+		"diff",
+		"json",
+		"jsondiffpatch"
+	],
 	"dependencies": {
 		"@dmsnell/diff-match-patch": "^1.1.0",
 		"@modelcontextprotocol/sdk": "^1.8.0",
+		"@types/node": "^25.0.3",
 		"fast-xml-parser": "^5.0.9",
 		"js-yaml": "^4.1.0",
 		"json5": "^2.2.3",
